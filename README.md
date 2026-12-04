@@ -1,74 +1,100 @@
 
 
-<img align="center" alt="Banner" src="[https://user-images.githubusercontent.com/22107794/139580686-887df369-edb8-4bc8-b607-4fbf6d7e4866.gif](https://user-images.githubusercontent.com/22107794/139580686-887df369-edb8-4bc8-b607-4fbf6d7e4866.gif)"/>
+<img align="center" alt="Banner" src="https://user-images.githubusercontent.com/22107794/139580686-887df369-edb8-4bc8-b607-4fbf6d7e4866.gif"/>
 
-\<h1 align="left">
-&#x20; \<img src="[https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)" width="28" />
-&#x20; Hi, I'm \<strong>Monish Kumar AR\</strong>
-\</h1>
+<h1 align="left">
+  <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="28" />
+  Hi, I'm <strong>Monish Kumar AR</strong>
+</h1>
 
-\<h3>Full Stack Developer | MERN Stack • Java Full Stack\</h3>
+<h3>Full Stack Developer | MERN Stack • Java Full Stack</h3>
 
-\<div align="left">
-&#x20; \<img align="right" width="350" src="[https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif](https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif)" />
+<div align="left">
+  <img align="right" width="350" src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif" />
 
-&#x20; \<p>
-&#x20;   I'm a Full Stack Developer passionate about building scalable web applications
-&#x20;   and modern digital experiences. I specialize in the MERN stack and Java Full
-&#x20;   Stack development, creating responsive frontends with React and robust backend
-&#x20;   systems using Node.js and Spring Boot.
-&#x20; \</p>
+  <p>
+    I'm a Full Stack Developer passionate about building scalable web applications
+    and modern digital experiences. I specialize in the MERN stack and Java Full
+    Stack development, creating responsive frontends with React and robust backend
+    systems using Node.js and Spring Boot.
+  </p>
 
-&#x20; \<p>
-&#x20;   \<img src="[https://img.shields.io/badge/🌍\_India-1e1e2e?style=for-the-badge](https://img.shields.io/badge/🌍_India-1e1e2e?style=for-the-badge)" />
-&#x20;   \<a href="mailto\:monish123ar\@gmail.com">
-&#x20;     \<img src="[https://img.shields.io/badge/📧\_monish123ar@gmail.com-1e1e2e?style=for-the-badge](https://img.shields.io/badge/📧_monish123ar@gmail.com-1e1e2e?style=for-the-badge)" />
-&#x20;   \</a>
-&#x20;   \<img src="[https://img.shields.io/badge/🤝\_Open_to_Collaboration-1e1e2e?style=for-the-badge](https://img.shields.io/badge/🤝_Open_to_Collaboration-1e1e2e?style=for-the-badge)" />
-&#x20; \</p>
+  <p>
+    <img src="https://img.shields.io/badge/🌍_India-1e1e2e?style=for-the-badge" />
+    <a href="mailto:monish123ar@gmail.com">
+      <img src="https://img.shields.io/badge/📧_monish123ar@gmail.com-1e1e2e?style=for-the-badge" />
+    </a>
+    <img src="https://img.shields.io/badge/🤝_Open_to_Collaboration-1e1e2e?style=for-the-badge" />
+  </p>
 
-&#x20; \<h3>🌐 Socials\</h3>
+  <h3>🌐 Socials</h3>
 
-&#x20; \<p align="left">
-&#x20;   \<a href="[https://github.com/monish394](https://github.com/monish394)">
-&#x20;     \<img src="[https://img.shields.io/badge/GitHub-1A1A1A?style=for-the-badge&logoColor=white](https://img.shields.io/badge/GitHub-1A1A1A?style=for-the-badge\&logoColor=white)" />
-&#x20;   \</a>
-&#x20;   \<a href="[https://www.linkedin.com/in/armonishkumar78/](https://www.linkedin.com/in/armonishkumar78/)">
-&#x20;     \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logoColor=white)" />
-&#x20;   \</a>
-&#x20; \</p>
+  <p align="left">
+    <a href="https://github.com/monish394">
+      <img src="https://img.shields.io/badge/GitHub-1A1A1A?style=for-the-badge&logoColor=white" />
+    </a>
+    <a href="https://www.linkedin.com/in/armonishkumar78/">
+      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white" />
+    </a>
+  </p>
 
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=monish394&style=flat-square&color=blue](https://komarev.com/ghpvc/?username=monish394\&style=flat-square\&color=blue)" alt="Profile Visit"/>
+  <img src="https://komarev.com/ghpvc/?username=monish394&style=flat-square&color=blue" alt="Profile Visit"/>
+</div>
 
-\</div>
-
-\<br clear="all" />
+<br clear="all" />
 
 ---
 
 ## 🛠️ Skills
 
-\<p align="center">
-
-\<table>
-
-\<tr> \<td width="50%" align="center"> \<h3>💻 Programming Languages\</h3> \<img src="[https://skillicons.dev/icons?i=java,js,ts,python](https://skillicons.dev/icons?i=java,js,ts,python)" height="50px" /> \<p>Java, JavaScript (ES6+), TypeScript, Python\</p> \</td>
-
-\<td width="50%" align="center"> \<h3>🎨 Frontend Development\</h3> \<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,redux,tailwind,bootstrap](https://skillicons.dev/icons?i=html,css,react,nextjs,redux,tailwind,bootstrap)" height="50px" /> \<p>HTML5, CSS3, React.js, Next.js, Redux, Context API, Tailwind CSS, Bootstrap, TanStack Query, Axios\</p> \</td> \</tr>
-
-\<tr> \<td width="50%" align="center"> \<h3>⚙️ Backend Development\</h3> \<img src="[https://skillicons.dev/icons?i=nodejs,express,spring,fastapi](https://skillicons.dev/icons?i=nodejs,express,spring,fastapi)" height="50px" /> \<p>Node.js, Express.js, Spring Boot, FastAPI, Hibernate, REST APIs, Socket.io, JWT Authentication & RBAC\</p> \</td>
-
-\<td width="50%" align="center"> \<h3>🗄️ Databases\</h3> \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis](https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis)" height="50px" /> \<p>MongoDB, Mongoose, MySQL, PostgreSQL, Redis\</p> \</td> \</tr>
-
-\<tr> \<td colspan="2" align="center"> \<h3>☁️ Cloud & DevOps\</h3> \<img src="[https://skillicons.dev/icons?i=aws,docker](https://skillicons.dev/icons?i=aws,docker)" height="50px" /> \<p>AWS EC2, Amazon S3, Amazon SQS, AWS Secrets Manager, Cloud Deployment, Deployment Verification & Redeployment\</p> \</td> \</tr>
-
-\<tr> \<td colspan="2" align="center"> \<h3>🧰 Tools & Platforms\</h3> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel,render](https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel,render)" height="50px" /> \<p>Git, GitHub, VS Code, Postman, Figma, Render, Vercel, Cloudinary, Razorpay\</p> \</td> \</tr>
-
-\<tr> \<td colspan="2" align="center"> \<h3>🤖 AI & Additional Technologies\</h3> \<p>Google Gemini AI, OpenAI, Socket.io, Joi, Multer, Nodemailer, React-Leaflet, Chart.js\</p> \</td> \</tr>
-
-\</table>
-
-\</p>
+<p align="center">
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <h3>💻 Programming Languages</h3>
+      <img src="https://skillicons.dev/icons?i=java,js,ts,python" height="50px" />
+      <p>Java, JavaScript (ES6+), TypeScript, Python</p>
+    </td>
+    <td width="50%" align="center">
+      <h3>🎨 Frontend Development</h3>
+      <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,redux,tailwind,bootstrap" height="50px" />
+      <p>HTML5, CSS3, React.js, Next.js, Redux, Context API, Tailwind CSS, Bootstrap, TanStack Query, Axios</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <h3>⚙️ Backend Development</h3>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,spring,fastapi" height="50px" />
+      <p>Node.js, Express.js, Spring Boot, FastAPI, Hibernate, REST APIs, Socket.io, JWT Authentication & RBAC</p>
+    </td>
+    <td width="50%" align="center">
+      <h3>🗄️ Databases</h3>
+      <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis" height="50px" />
+      <p>MongoDB, Mongoose, MySQL, PostgreSQL, Redis</p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <h3>☁️ Cloud & DevOps</h3>
+      <img src="https://skillicons.dev/icons?i=aws,docker" height="50px" />
+      <p>AWS EC2, Amazon S3, Amazon SQS, AWS Secrets Manager, Cloud Deployment, Deployment Verification & Redeployment</p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <h3>🧰 Tools & Platforms</h3>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel,render" height="50px" />
+      <p>Git, GitHub, VS Code, Postman, Figma, Render, Vercel, Cloudinary, Razorpay</p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <h3>🤖 AI & Additional Technologies</h3>
+      <p>Google Gemini AI, OpenAI, Socket.io, Joi, Multer, Nodemailer, React-Leaflet, Chart.js</p>
+    </td>
+  </tr>
+</table>
+</p>
 
 ## 🚀 Featured Projects
 
@@ -83,6 +109,7 @@
 - Implemented real-time communication and status updates using Socket.io.
 
 **GitHub:** [Asset Maintenance System](https://github.com/monish394/Asset-Maintenance)
+
 **Live:** [assetmaintenance.me](https://assetmaintenance.me/home)
 
 ### 📋 Internal Team Task Board
@@ -110,6 +137,7 @@ Architected a full-stack, role-based (Admin / Member) task management platform c
 - Implemented OTP-based password recovery for account security.
 
 **GitHub:** [Expense Tracker](https://github.com/monish394/Expense-Tracker)
+
 **Live:** [expense-tracker-management.onrender.com](https://expense-tracker-management.onrender.com)
 
 ### 📅 SchedulePro — Smart Scheduling Platform
@@ -121,6 +149,7 @@ Architected a full-stack, role-based (Admin / Member) task management platform c
 - Designed a user-friendly interface with Tailwind CSS for seamless cross-device access.
 
 **GitHub:** [Scheduling Platform](https://github.com/monish394/Scheduling-Platform)
+
 **Live:** [scheduling-platform-management.onrender.com](https://scheduling-platform-management.onrender.com)
 
 ### 👤 User Management System
@@ -137,10 +166,10 @@ Architected a full-stack, role-based (Admin / Member) task management platform c
 
 ## 📊 GitHub Stats
 
-\<!--
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=monish394&show_icons=true&theme=radical](https://github-readme-stats.vercel.app/api?username=monish394\&show_icons=true\&theme=radical)" alt="GitHub Stats"/>
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=monish394&layout=compact&theme=radical](https://github-readme-stats.vercel.app/api/top-langs/?username=monish394\&layout=compact\&theme=radical)" alt="Top Languages"/>
-\</p>
-\-->
+<!--
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=monish394&show_icons=true&theme=radical" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=monish394&layout=compact&theme=radical" alt="Top Languages"/>
+</p>
+-->
 
